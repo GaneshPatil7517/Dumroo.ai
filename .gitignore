@@ -21,3 +21,6 @@ build/
 # Secrets & local config
 .env
 .env.*
+
+# Raw local video recordings (compressed copy lives in demo/walkthrough.mp4)
+/*.mp4
